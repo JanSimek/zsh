@@ -159,8 +159,8 @@ cn                 # prompt for a session name (Enter = folder name), then start
 cn --model opus    # extra args pass through to claude
 ```
 
-The name shows in Claude's prompt box, the terminal title and the `/resume` picker;
-resume it later with `claude --resume <name>`.
+The name shows in Claude's prompt box, the terminal title / tab (in Konsole too, set via
+D-Bus and restored on exit) and the `/resume` picker; resume it later with `claude --resume <name>`.
 
 ## ConfigAir build envs (`local.zsh`)
 
